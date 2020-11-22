@@ -4,7 +4,7 @@ On some websites, developers can get very creative with implementation in DNN.  
 
 In fact, did you even realize that pages in DNN has settings that you can use in the same way that you may be aware of with `ModuleSettings` and `TabModuleSettings`?  That's right!  This module basically allows you to edit the `TabSettings` table for the given page that this module is on.  
 
-# How to use the Page Settings Editor Module  
+# How to Use the Page Settings Editor Module  
 
 [Download the latest release](https://github.com/UpendoVentures/Page-Settings-Editor/releases/latest) of the module.  
 
