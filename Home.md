@@ -18,17 +18,17 @@ Add the module to the page.
 
 Set the permissions for the module to **NOT** inherit view from the page using the module settings view.  
 
-IMAGE
+![Setting View Permissions](https://github.com/UpendoVentures/Page-Settings-Editor/blob/01.00.01/Assets/Documentation/Page-Settings-Editor/dnn-page-setting-editor-setup-01.png)
 
 **IMPORTANT!** In almost all cases, you should ensure that `Administrators` are the only people who can edit the page settings.  Anyone else may not have the technical savviness to prevent mistakes that could crash the page (or potentially the entire website).   
 
 In some cases, the current page may not have any settings to display.  In most cases, though, your initial view will look something like what you see below.  
 
-IMAGE
+![Page Settings Editor](https://github.com/UpendoVentures/Page-Settings-Editor/blob/01.00.01/Assets/Documentation/Page-Settings-Editor/dnn-page-setting-editor-setup-02.png)
 
 For each setting listed, you can click the Edit button to change its value.  The delete button does exactly what you think... It deletes the page setting next to it.  
 
-IMAGE
+![Editing a Page Setting](https://github.com/UpendoVentures/Page-Settings-Editor/blob/01.00.01/Assets/Documentation/Page-Settings-Editor/dnn-page-setting-editor-setup-03.png)
 
 Below the active settings is an area where you can add a new one of your own.  Just enter any desired value for the setting name and value, then click the Save button.  That's all there is to it!  
 
